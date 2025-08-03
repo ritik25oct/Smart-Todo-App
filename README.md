@@ -1,4 +1,4 @@
-# VibeCoding Todo App
+# Smart Todo App
 
 A modern, responsive todo application built with HTML, CSS, and JavaScript. Features a beautiful UI with proper color theory, task prioritization, due date management, and advanced filtering capabilities.
 
